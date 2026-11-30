@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Mutation data the user downloads separately (see README)
+biomuta-master.csv
+
+# Run outputs
+# downloaded PDB structure files
+PDBIDs/
+# DaliLite internal data files (the empty folder itself is kept)
+DAT/*
+!DAT/.gitkeep
+# DaliLite error log written by DALI_Align.py
+/err
+# DaliLite alignment files, one per PDB chain, e.g. 2BOVA.txt
+/[0-9]???[A-Za-z0-9].txt
+# HTML report written by result.py, named after the input PDB ID, e.g. 4Q21.html
+/[0-9]???.html

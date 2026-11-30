@@ -10,13 +10,12 @@ from robobrowser import RoboBrowser
 br = RoboBrowser()
 br.open('https://zhanglab.ccmb.med.umich.edu/TM-align/')
 upload_form = br.get_form()
-os.chdir('/Users/mohamadhoballa/PycharmProjects/tmaligners/PDBIDs')
+os.chdir('path/to/tmaligners/PDBIDs')
 filename = "Alignment-%s.txt" % PDB_Protein_Input
 f = open(filename, "w+")
 for pdb in unq_Ston_PDB1:
-    upload_form['pdb1'].value = open('/Users/mohamadhoballa/PycharmProjects/tmaligners/PDBIDs/%s.pdb' % PDB_Protein_Input, 'r')
-    upload_form['pdb2'].value = open('/Users/mohamadhoballa/PycharmProjects/tmaligners/PDBIDs/%s.pdb' % pdb, 'r')
-    # upload_form["email"] = "mhdhoballa@gmail.com"
+    upload_form['pdb1'].value = open('path/to/tmaligners/PDBIDs/%s.pdb' % PDB_Protein_Input, 'r')
+    upload_form['pdb2'].value = open('path/to/tmaligners/PDBIDs/%s.pdb' % pdb, 'r')
     br.submit_form(upload_form)
     src = str(br.parsed())
     start = 'TM-align/tmp/'

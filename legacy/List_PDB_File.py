@@ -48,7 +48,7 @@ def reemovNestings(l):
 
 uniprot_list = Readfamily.uniprot_list
 Input_Protein = Readfamily.Input_Protein
-path = "/Users/mohamadhoballa/PycharmProjects/tmaligners"
+path = "path/to/tmaligners"
 file_name = os.path.join(path, "UniProt_to_PDB.txt")
 my_file = open("UniProt_to_PDB.txt", 'r')
 y = my_file.read()

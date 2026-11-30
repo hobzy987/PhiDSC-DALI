@@ -24,8 +24,8 @@ def removal_index(string, list_of_index):
 
 
 
-os.chdir('/Users/mohamadhoballa/PycharmProjects/tmaligners/PDBIDs')
-path = '/Users/mohamadhoballa/PycharmProjects/tmaligners/PDBIDs'
+os.chdir('path/to/tmaligners/PDBIDs')
+path = 'path/to/tmaligners/PDBIDs'
 # filename = "Alignment-4Q21.txt"
 file_name = os.path.join(path, filename)
 my_file = open(filename, 'r')
